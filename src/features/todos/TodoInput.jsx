@@ -4,15 +4,15 @@ export default function TodoInput({ onAddTodo }) {
   const [taskText, setTaskText] = useState("");
 
   const handleSubmit = (e) => {
-    e.preventDefault(); // جلوگیری از رفرش شدن صفحه هنگام ثبت فرم
+    e.preventDefault(); 
 
-    // جلوگیری از ثبت مقادیر خالی یا فقط Space
+    
     if (taskText.trim() === "") return; 
 
-    // ارسال متن به کامپوننت والد
+
     onAddTodo(taskText.trim());
 
-    // پاک کردن اینپوت بعد از ثبت موفق
+
     setTaskText(""); 
   };
 

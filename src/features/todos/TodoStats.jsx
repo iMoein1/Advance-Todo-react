@@ -1,6 +1,6 @@
 export default function TodoStats({ total, completed, onClearCompleted }) {
-  // محاسبه درصد پیشرفت برای استفاده‌های گرافیکی در آینده
-  const percentage = total > 0 ? Math.round((completed / total) * 100) : 0;
+
+    const percentage = total > 0 ? Math.round((completed / total) * 100) : 0;
 
   return (
     <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 p-4 bg-slate-50 border border-slate-100 rounded-xl mt-6 text-sm">

@@ -11,7 +11,7 @@ function App() {
   const [filter, setFilter] = useState("all");
 
   const handleAddTodo = (text) => {
-    // حل مشکل هاست: تولید ID یکتا بدون نیاز به سرویس‌های امنیتی مرورگر
+    
     const uniqueId = Date.now().toString(36) + Math.random().toString(36).substring(2, 9);
     
     const newTodo = {
